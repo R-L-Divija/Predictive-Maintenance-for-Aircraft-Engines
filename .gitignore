@@ -1,0 +1,6 @@
+data/processed/*.npy
+catboost_info/
+venv/
+__pycache__/
+.env
+*.pyc
